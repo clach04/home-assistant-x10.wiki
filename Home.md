@@ -8,3 +8,8 @@ Steps:
 4. test for a bit
 5. review light.x10 and add a new config option for driver/device type; `heyu` (default if not set), `cm17a` (maybe rename to `firecracker`, and `mochad`.
 6. then hack in code from #2/#3
+
+
+Questions:
+
+1. how to switch on a lamp to full (or minimum brightness). On/off appears to reuse last know brightness level/
